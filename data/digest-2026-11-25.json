@@ -1,0 +1,60 @@
+[
+  {
+    "title": "Quatro alunas bolsistas do Insper se preparam para estudar políticas digitais na Suíça",
+    "url": "https://www.insper.edu.br/pt/conteudos/tecnologia/quatro-alunas-bolsistas-do-insper-se-preparam-para-estudar-politicas-digitais-na-suica",
+    "date": "2026-11-24T12:23:00.000Z",
+    "summary": "Selecionadas para o Digital Policy and Leadership Program (DPLP), estudantes passarão o primeiro semestre de 2027 na Universidade de St. Gallen",
+    "category": "Notícia",
+    "tags": [
+      "area-de-conhecimento:direito",
+      "area-de-conhecimento:ciência-da-computação",
+      "tipos-de-conteudo:acontece-no-insper/internacional",
+      "area-de-conhecimento:tecnologia",
+      "area-de-conhecimento:engenharia",
+      "tipos-de-conteudo:acontece-no-insper/programa-de-bolsas"
+    ],
+    "inscricaoAberta": false,
+    "score": 60,
+    "motivo": "Oportunidade internacional em políticas digitais para alunos do Insper; tech-adjacente, mas menos técnica.",
+    "acao": "considera",
+    "tema": "Carreira"
+  },
+  {
+    "title": "Bolsista do Insper mescla algoritmos e biotecnologia no programa de verão da Universidade de Illinois",
+    "url": "https://www.insper.edu.br/pt/conteudos/tecnologia/bolsista-do-insper-mescla-algoritmos-e-biotecnologia-no-programa-de-verao-da-universidade-de-illinois",
+    "date": "2026-11-25T11:52:00.000Z",
+    "summary": "Ana Beatriz da Cunha, do curso de Ciência da Computação, participou de projeto de pesquisa no laboratório Parasol, nos Estados Unidos",
+    "category": "Notícia",
+    "tags": [
+      "tipos-de-conteudo:pesquisa-na-graduação",
+      "area-de-conhecimento:ciência-da-computação",
+      "tipos-de-conteudo:acontece-no-insper/internacional",
+      "area-de-conhecimento:tecnologia",
+      "tipos-de-conteudo:acontece-no-insper/parcerias",
+      "tipos-de-conteudo:acontece-no-insper/programa-de-bolsas"
+    ],
+    "inscricaoAberta": false,
+    "score": 92,
+    "motivo": "Aluna de Ciência da Computação do Insper em pesquisa internacional com algoritmos: diretamente alinhado ao perfil.",
+    "acao": "leia",
+    "tema": "Pesquisa"
+  },
+  {
+    "title": "DataCast 360° conecta inteligência artificial às decisões de empresas e sociedade",
+    "url": "https://www.insper.edu.br/pt/conteudos/dados/datacast-360-conecta-inteligencia-artificial-as-decisoes-de-empresas-e-sociedade",
+    "date": "2026-11-23T11:59:00.000Z",
+    "summary": "Nova temporada do podcast do Centro de Dados e IA do Insper reúne pesquisadores e lideranças para discutir regulação, segurança, sustentabilidade e caminhos para transformar inovação em resultados",
+    "category": "Notícia",
+    "tags": [
+      "area-de-conhecimento:tecnologia/dados",
+      "area-de-conhecimento:tecnologia/inteligência-artificial",
+      "area-de-conhecimento:tecnologia/transformação-digital",
+      "centro-de-conhecimento:centro-de-ci-ncia-de-dados"
+    ],
+    "inscricaoAberta": false,
+    "score": 80,
+    "motivo": "Podcast do Centro de Dados e IA do Insper sobre inteligência artificial: alto interesse em IA interna.",
+    "acao": "leia",
+    "tema": "Pesquisa"
+  }
+]
