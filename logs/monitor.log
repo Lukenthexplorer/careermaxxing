@@ -129,3 +129,9 @@
 [2026-11-25T20:23:19.656Z] 16 itens classificados, 3 passaram no filtro (score >= 60)
 [2026-11-25T20:23:19.657Z] Digest salvo em data/digest-2026-11-25.json
 [2026-11-25T20:23:20.135Z] Email enviado para lucas.kenji2002@hotmail.com
+[2026-11-30T23:55:24.656Z] Iniciando execução do monitor de notícias do Insper
+[2026-11-30T23:55:32.521Z] Scraper encontrou 34 itens (notícias + eventos)
+[2026-11-30T23:55:32.532Z] 17 itens novos (não vistos antes, 0 descartados por título similar)
+[2026-11-30T23:55:57.239Z] 17 itens classificados, 4 passaram no filtro (score >= 60)
+[2026-11-30T23:55:57.241Z] Digest salvo em data/digest-2026-11-30.json
+[2026-11-30T23:55:57.451Z] Email enviado para lucas.kenji2002@hotmail.com

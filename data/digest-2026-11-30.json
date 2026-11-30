@@ -1,0 +1,68 @@
+[
+  {
+    "title": "Expo Tech",
+    "url": "https://www.insper.edu.br/pt/eventos/2026/12/expo-tech",
+    "date": "2026-12-09T03:00:00.000Z",
+    "summary": "",
+    "category": "Evento",
+    "tags": [
+      "tipos-de-evento:presencial"
+    ],
+    "inscricaoAberta": false,
+    "score": 92,
+    "motivo": "Evento de tecnologia dentro do Insper, perfeitamente alinhado ao perfil.",
+    "acao": "leia",
+    "tema": "Evento"
+  },
+  {
+    "title": "Lançamento do livro - Computação Bayesiana via MCMC: 30 anos de histórias",
+    "url": "https://www.insper.edu.br/pt/eventos/2026/12/lancamento-do-livro-computacao-bayesiana-via-mcmc-30-anos-de-historias",
+    "date": "2026-12-02T03:00:00.000Z",
+    "summary": "",
+    "category": "Evento",
+    "tags": [
+      "tipos-de-evento:presencial"
+    ],
+    "inscricaoAberta": false,
+    "score": 65,
+    "motivo": "Evento interno sobre computação bayesiana/MCMC, relevante para fundamentos de ML.",
+    "acao": "considera",
+    "tema": "Evento"
+  },
+  {
+    "title": "Professor Hedibert Lopes é eleito presidente da International Society for Bayesian Analysis",
+    "url": "https://www.insper.edu.br/pt/conteudos/politicas-publicas/professor-hedibert-lopes-e-eleito-presidente-da-international-society-for-bayesian-analysis",
+    "date": "2026-11-30T14:20:00.000Z",
+    "summary": "O coordenador acadêmico do Núcleo de Ciência de Dados e Decisão do Centro de Gestão e Políticas Públicas do Insper vai integrar o comitê executivo da ISBA pelos próximos três anos",
+    "category": "Notícia",
+    "tags": [
+      "area-de-conhecimento:políticas-públicas",
+      "docentes:",
+      "tipos-de-conteudo:insper-conhecimento",
+      "centro-de-conhecimento:centro-de-gest-o-e-pol-ticas-p-blicas"
+    ],
+    "inscricaoAberta": false,
+    "score": 60,
+    "motivo": "Professor de ciência de dados em destaque internacional; estatística bayesiana é base de ML.",
+    "acao": "considera",
+    "tema": "Pesquisa"
+  },
+  {
+    "title": "Insper e A.C.Camargo depositam pedido de patente de dispositivo médico desenvolvido para radioterapia",
+    "url": "https://www.insper.edu.br/pt/conteudos/engenharia/insper-e-accamargo-depositam-pedido-de-patente-de-dispositivo-medico-desenvolvido-para-radioterapia",
+    "date": "2026-11-26T17:36:00.000Z",
+    "summary": "Projeto de Capstone combina componentes termomoldáveis e peça separadora para simplificar a preparação do dispositivo usado na radioterapia. Próxima etapa será a avaliação clínica do protótipo",
+    "category": "Notícia",
+    "tags": [
+      "tipos-de-conteudo:pesquisa-na-graduação",
+      "area-de-conhecimento:tecnologia",
+      "area-de-conhecimento:engenharia",
+      "tipos-de-conteudo:acontece-no-insper/parcerias"
+    ],
+    "inscricaoAberta": false,
+    "score": 72,
+    "motivo": "Projeto de Capstone do Insper com patente mostra potencial de pesquisa aplicada e inovação para alunos de tech.",
+    "acao": "leia",
+    "tema": "Pesquisa"
+  }
+]
