@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Alunos de Ciência da Computação são premiados no Hackathon Fiesp",
+    "url": "https://www.insper.edu.br/pt/conteudos/tecnologia/alunos-de-ciencia-da-computacao-sao-premiados-no-hackathon-fiesp",
+    "date": "2026-12-01T23:44:00.000Z",
+    "summary": "Realizado em parceria com a Receita Federal, o desafio reuniu mais de 90 participantes de diferentes instituições de ensino. A equipe do Insper ficou em terceiro lugar",
+    "category": "Notícia",
+    "tags": [
+      "area-de-conhecimento:ciência-da-computação",
+      "area-de-conhecimento:tecnologia",
+      "centro-de-conhecimento:centro-de-ci-ncia-de-dados",
+      "tipos-de-conteudo:acontece-no-insper/programa-de-bolsas"
+    ],
+    "inscricaoAberta": false,
+    "score": 95,
+    "motivo": "Hackathon com alunos do próprio curso de Ciência da Computação do Insper.",
+    "acao": "leia",
+    "tema": "Evento"
+  },
+  {
+    "title": "Parceria entre Insper e TCS completa um ano com avanços em pesquisa e inovação",
+    "url": "https://www.insper.edu.br/pt/conteudos/acontece-no-insper/parceria-entre-insper-e-tcs-completa-um-ano-com-avancos-em-pesquisa-e-inovacao",
+    "date": "2026-12-02T17:45:00.000Z",
+    "summary": "Primeiro centro de inovação da TCS na América Latina, o Pace Port São Paulo recebeu mais de 30 empresas, abriu frentes de pesquisa e prepara projetos de maior fôlego",
+    "category": "Notícia",
+    "tags": [
+      "centro-de-conhecimento:hub-de-inova--o-e-empreendedorismo-paulo-cunha",
+      "tipos-de-conteudo:acontece-no-insper",
+      "area-de-conhecimento:gestão-e-negócios/empreendedorismo-e-inovacao",
+      "tipos-de-conteudo:acontece-no-insper/parcerias",
+      "tipos-de-conteudo:acontece-no-insper/institucional"
+    ],
+    "inscricaoAberta": false,
+    "score": 65,
+    "motivo": "Centro de inovação em tecnologia dentro do Insper, com frentes de pesquisa relevantes para CC.",
+    "acao": "considera",
+    "tema": "Pesquisa"
+  },
+  {
+    "title": "Rodolfo Avelino é reeleito para o Comitê Gestor da Internet no Brasil",
+    "url": "https://www.insper.edu.br/pt/conteudos/engenharia/rodolfo-avelino-e-reeleito-para-o-comite-gestor-da-internet-no-brasil",
+    "date": "2026-11-25T11:55:00.000Z",
+    "summary": "Professor do Insper representará o terceiro setor por mais três anos, com foco nos impactos da inteligência artificial e na ampliação da participação da sociedade civil",
+    "category": "Notícia",
+    "tags": [
+      "area-de-conhecimento:ciência-da-computação",
+      "area-de-conhecimento:tecnologia",
+      "area-de-conhecimento:engenharia",
+      "docentes:"
+    ],
+    "inscricaoAberta": false,
+    "score": 70,
+    "motivo": "Professor da área de tecnologia do Insper com atuação focada em impactos de IA.",
+    "acao": "leia",
+    "tema": "Outro"
+  }
+]
