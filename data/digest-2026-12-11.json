@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Insper e TCS lançam Laboratório de Cibersegurança",
+    "url": "https://www.insper.edu.br/pt/conteudos/acontece-no-insper/lancamento-laboratorio-ciberseguranca-cyber-lab",
+    "date": "2026-12-08T16:35:00.000Z",
+    "summary": "Primeiro laboratório da parceria no TCS Pace Port São Paulo, o Cyber Lab reúne professores, alunos de graduação e profissionais da empresa em projetos de pesquisa aplicada",
+    "category": "Notícia",
+    "tags": [
+      "centro-de-conhecimento:hub-de-inova--o-e-empreendedorismo-paulo-cunha",
+      "tipos-de-conteudo:acontece-no-insper",
+      "area-de-conhecimento:gestão-e-negócios/empreendedorismo-e-inovacao",
+      "tipos-de-conteudo:acontece-no-insper/parcerias",
+      "tipos-de-conteudo:acontece-no-insper/institucional"
+    ],
+    "inscricaoAberta": false,
+    "score": 90,
+    "motivo": "Novo laboratório de cibersegurança no Insper com participação de alunos de graduação em pesquisa aplicada.",
+    "acao": "leia",
+    "tema": "Pesquisa"
+  },
+  {
+    "title": "Análise da rede global de comércio de alimentos recebe menção honrosa no Prêmio Insper de Iniciação Científica e Tecnológica",
+    "url": "https://www.insper.edu.br/pt/conteudos/tecnologia/analise-da-rede-global-de-comercio-de-alimentos-recebe-mencao-honrosa-no-premio-insper-de-iniciacao-cientifica-e-tecnologica",
+    "date": "2026-12-07T20:08:00.000Z",
+    "summary": "Trabalho da bolsista Ana Beatriz da Cunha conta com o reconhecimento na nova categoria PIBIC-Tech, destinada aos projetos de iniciação científica em Engenharia e Computação",
+    "category": "Notícia",
+    "tags": [
+      "tipos-de-conteudo:pesquisa-na-graduação",
+      "area-de-conhecimento:ciência-da-computação",
+      "tipos-de-conteudo:acontece-no-insper/programa-de-bolsas"
+    ],
+    "inscricaoAberta": false,
+    "score": 70,
+    "motivo": "Prêmio PIBIC-Tech em Engenharia e Computação, relevante para quem quer fazer IC.",
+    "acao": "leia",
+    "tema": "Pesquisa"
+  },
+  {
+    "title": "Aluno do Insper volta do programa de verão da Universidade de Illinois ainda mais fascinado por ciência de dados",
+    "url": "https://www.insper.edu.br/pt/conteudos/tecnologia/aluno-do-insper-volta-do-programa-de-verao-da-universidade-de-illinois-ainda-mais-fascinado-por-ciencia-de-dados",
+    "date": "2026-12-07T20:06:00.000Z",
+    "summary": "No laboratório Parasol, Alex Chequer pôs em prática diversos conhecimentos de machine learning e deep learning que adquiriu no curso de Ciência da Computação",
+    "category": "Notícia",
+    "tags": [
+      "tipos-de-conteudo:pesquisa-na-graduação",
+      "area-de-conhecimento:ciência-da-computação",
+      "tipos-de-conteudo:acontece-no-insper/internacional",
+      "area-de-conhecimento:tecnologia",
+      "tipos-de-conteudo:acontece-no-insper/parcerias"
+    ],
+    "inscricaoAberta": false,
+    "score": 92,
+    "motivo": "Aluno de CC do Insper em pesquisa de machine learning no exterior: alinhadíssimo.",
+    "acao": "leia",
+    "tema": "Pesquisa"
+  }
+]
