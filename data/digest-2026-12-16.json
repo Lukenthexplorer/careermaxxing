@@ -1,0 +1,90 @@
+[
+  {
+    "title": "Projeto de iniciação tecnológica desenvolve ferramenta que facilita o ensino de linguagem Assembly",
+    "url": "https://www.insper.edu.br/pt/conteudos/tecnologia/projeto-de-iniciacao-tecnologica-desenvolve-ferramenta-que-facilita-o-ensino-de-linguagem-assembly",
+    "date": "2026-12-15T19:29:00.000Z",
+    "summary": "Iniciativa da aluna bolsista Giovanna Barros Scalco recebe menção honrosa durante o encerramento da quarta edição do Simpósio de Iniciação Científica e Tecnológica do Insper",
+    "category": "Notícia",
+    "tags": [
+      "tipos-de-conteudo:pesquisa-na-graduação",
+      "area-de-conhecimento:ciência-da-computação"
+    ],
+    "inscricaoAberta": false,
+    "score": 80,
+    "motivo": "Iniciação tecnológica em computação dentro do Insper, diretamente relevante",
+    "acao": "leia",
+    "tema": "Pesquisa"
+  },
+  {
+    "title": "Aluno apresenta projeto destacado no Prêmio Insper PIBITI em evento nacional de IA",
+    "url": "https://www.insper.edu.br/pt/conteudos/tecnologia/aluno-apresenta-projeto-destacado-no-premio-insper-pibiti-em-evento-nacional-de-ia",
+    "date": "2026-12-15T19:28:00.000Z",
+    "summary": "Agraciado com menção honrosa, o trabalho de Matheus Borba, orientado pelo professor Fabrício Barth, analisa a explicabilidade de ferramenta usada por médicos",
+    "category": "Notícia",
+    "tags": [
+      "tipos-de-conteudo:pesquisa-na-graduação",
+      "area-de-conhecimento:ciência-da-computação",
+      "tipos-de-conteudo:acontece-no-insper/programa-de-bolsas",
+      "tipos-de-conteudo:insper-conhecimento"
+    ],
+    "inscricaoAberta": false,
+    "score": 92,
+    "motivo": "Pesquisa em IA e explicabilidade feita por aluno do Insper",
+    "acao": "leia",
+    "tema": "Pesquisa"
+  },
+  {
+    "title": "Na Universidade de Illinois, aluno do Insper aplica algoritmos ao estudo do câncer",
+    "url": "https://www.insper.edu.br/pt/conteudos/tecnologia/na-universidade-de-illinois-aluno-do-insper-aplica-algoritmos-ao-estudo-do-cancer",
+    "date": "2026-12-15T19:26:00.000Z",
+    "summary": "Estudante de Ciência da Computação, Gustavo Souza Cruz participou do programa de verão em pesquisa no campus de Urbana-Champaign, nos Estados Unidos&nbsp;",
+    "category": "Notícia",
+    "tags": [
+      "tipos-de-conteudo:pesquisa-na-graduação",
+      "area-de-conhecimento:ciência-da-computação",
+      "tipos-de-conteudo:acontece-no-insper/internacional"
+    ],
+    "inscricaoAberta": false,
+    "score": 88,
+    "motivo": "Aluno de Ciência da Computação em pesquisa internacional com algoritmos",
+    "acao": "leia",
+    "tema": "Pesquisa"
+  },
+  {
+    "title": "Na Universidade de Chicago, aluno do Insper aplica computação ao estudo da segregação escolar",
+    "url": "https://www.insper.edu.br/pt/conteudos/engenharia/na-universidade-de-chicago-aluno-do-insper-aplica-computacao-ao-estudo-da-segregacao-escolar",
+    "date": "2026-12-15T19:25:00.000Z",
+    "summary": "Em sua segunda experiência acadêmica no exterior, Vinícius Rodrigues de Freitas automatizou o processamento de dados de escolas americanas e aprendeu métodos de pesquisa qualitativa",
+    "category": "Notícia",
+    "tags": [
+      "tipos-de-conteudo:pesquisa-na-graduação",
+      "area-de-conhecimento:ciência-da-computação",
+      "tipos-de-conteudo:acontece-no-insper/internacional",
+      "tipos-de-conteudo:acontece-no-insper/programa-de-bolsas"
+    ],
+    "inscricaoAberta": false,
+    "score": 75,
+    "motivo": "Experiência de pesquisa aplicando computação, inspirador para a carreira acadêmica",
+    "acao": "leia",
+    "tema": "Pesquisa"
+  },
+  {
+    "title": "Insper e MDS firmam acordo para facilitar a consulta a dados sobre políticas sociais",
+    "url": "https://www.insper.edu.br/pt/conteudos/dados/insper-e-mds-firmam-acordo-para-facilitar-a-consulta-a-dados-sobre-politicas-sociais",
+    "date": "2026-12-14T19:46:00.000Z",
+    "summary": "Centro de Dados e Inteligência Artificial do Insper dará suporte à DIRA, assistente que usa IA generativa para consultar indicadores, estudos e relatórios do ministério",
+    "category": "Notícia",
+    "tags": [
+      "tipos-de-conteudo:acontece-no-insper",
+      "area-de-conhecimento:tecnologia",
+      "centro-de-conhecimento:centro-de-ci-ncia-de-dados",
+      "tipos-de-conteudo:acontece-no-insper/parcerias",
+      "tipos-de-conteudo:acontece-no-insper/institucional"
+    ],
+    "inscricaoAberta": false,
+    "score": 72,
+    "motivo": "Centro de Dados e IA do Insper aplicando IA generativa, oportunidade de pesquisa",
+    "acao": "leia",
+    "tema": "Pesquisa"
+  }
+]
