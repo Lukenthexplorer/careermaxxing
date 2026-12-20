@@ -1,0 +1,37 @@
+[
+  {
+    "title": "ExpoTech destaca aprendizagem prática e inovação nas Engenharias",
+    "url": "https://www.insper.edu.br/pt/conteudos/engenharia/expotech-destaca-aprendizagem-pratica-e-inovacao-nas-engenharias--",
+    "date": "2026-12-18T18:12:00.000Z",
+    "summary": "Com 26 projetos desenvolvidos por estudantes, evento apresentou soluções tecnológicas, promoveu experiências interativas nos laboratórios e reconheceu iniciativas de destaque em quatro categorias",
+    "category": "Notícia",
+    "tags": [
+      "area-de-conhecimento:ciência-da-computação",
+      "area-de-conhecimento:tecnologia",
+      "area-de-conhecimento:engenharia"
+    ],
+    "inscricaoAberta": false,
+    "score": 90,
+    "motivo": "Evento interno do Insper com projetos tecnológicos de estudantes — altamente alinhado.",
+    "acao": "leia",
+    "tema": "Evento"
+  },
+  {
+    "title": "Inteligência artificial amplia as possibilidades de gestão das entregas urbanas",
+    "url": "https://www.insper.edu.br/pt/conteudos/gestao-e-negocios/inteligencia-artificial-amplia-as-possibilidades-de-gestao-das-entregas-urbanas",
+    "date": "2026-12-18T18:11:00.000Z",
+    "summary": "Encontro no Insper reuniu representantes de Casas Bahia e Magazine Luiza para discutir aplicações na última milha, desafios de implementação e tendências para o transporte",
+    "category": "Notícia",
+    "tags": [
+      "tipos-de-conteudo:acontece-no-insper",
+      "centro-de-conhecimento:centro-de-estudos-em-neg-cios",
+      "area-de-conhecimento:gestão-e-negócios/operação-e-projetos",
+      "area-de-conhecimento:gestão-e-negócios"
+    ],
+    "inscricaoAberta": false,
+    "score": 72,
+    "motivo": "Evento no Insper sobre aplicações reais de IA, relevante mesmo com viés de negócios.",
+    "acao": "leia",
+    "tema": "Evento"
+  }
+]
