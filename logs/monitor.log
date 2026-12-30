@@ -165,3 +165,9 @@
 [2026-12-25T17:29:41.519Z] 0 itens classificados, 0 passaram no filtro (score >= 60)
 [2026-12-25T17:29:41.520Z] Digest salvo em data/digest-2026-12-25.json
 [2026-12-25T17:29:41.521Z] Digest vazio — email não enviado (SEND_EMPTY_DIGEST=true para forçar)
+[2026-12-30T23:02:05.233Z] Iniciando execução do monitor de notícias do Insper
+[2026-12-30T23:02:11.242Z] Scraper encontrou 27 itens (notícias + eventos)
+[2026-12-30T23:02:11.245Z] 3 itens novos (não vistos antes, 0 descartados por título similar)
+[2026-12-30T23:02:16.690Z] 3 itens classificados, 0 passaram no filtro (score >= 60)
+[2026-12-30T23:02:16.693Z] Digest salvo em data/digest-2026-12-30.json
+[2026-12-30T23:02:16.694Z] Digest vazio — email não enviado (SEND_EMPTY_DIGEST=true para forçar)
